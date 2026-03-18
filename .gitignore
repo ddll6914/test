@@ -1,0 +1,5 @@
+node_modules/
+output/
+*.msi
+*.exe
+.claude/skills/gmail/chrome_profile/

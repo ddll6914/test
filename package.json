@@ -1,0 +1,13 @@
+{
+  "name": "office-live-demo",
+  "version": "1.0.0",
+  "description": "AI Agent Office Live Demo - Excel/Word/PPT/Gmail/Web automation",
+  "private": true,
+  "dependencies": {
+    "winax": "^3.4.1",
+    "docx": "^9.2.0",
+    "chartjs-node-canvas": "^4.1.6",
+    "puppeteer-core": "^24.2.1",
+    "koffi": "^2.9.0"
+  }
+}
